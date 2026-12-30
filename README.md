@@ -48,7 +48,7 @@ I enjoy working across the software stack, from designing interactive frontend e
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,postgres,mysql,fastapi,restapi&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,postgres,mysql,fastapi&theme=dark"/>
 </p>
 
 ### AI / Machine Learning
