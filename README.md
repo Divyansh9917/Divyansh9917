@@ -1,102 +1,206 @@
-## Hi there! 
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=200&section=header&text=Divyansh%20Mishra&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Building%20Things%20That%20Scale&descAlignY=60&descSize=16" width="100%"/>
 
-I'm **Divyansh Mishra** — a student at Indian Institute Of Information Technology (IIIT) Bhagalpur. I'm a full stack web developer who enjoys building modern, responsive web apps and shipping user-friendly experiences. 
+### Software Developer | Distributed Systems | Full-Stack | AI
 
-✨ Tagline: Crafting polished web UIs and interactive projects with JavaScript & TypeScript.
+[![GitHub](https://img.shields.io/badge/GitHub-Divyansh9917-181717?style=for-the-badge&logo=github)](https://github.com/Divyansh9917)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Divyansh9917/Divyansh-Mishra-Portfolio)
+[![Profile Views](https://komarev.com/ghpvc/?username=Divyansh9917&style=for-the-badge&color=6366f1)](https://github.com/Divyansh9917)
 
+*Turning complex problems into scalable software solutions.*
 
+</div>
 
-#### About Me
+---
 
-- Name: Divyansh Mishra
-- Role: Student & Web Developer (IIIT Bhagalpur)
-- Location: India 🇮🇳
+## 👨‍💻 About Me
 
-I'm currently studying at IIIT Bhagalpur and focusing on building full-featured web applications. My recent work includes music-player clones and modern web apps deployed to Vercel. I enjoy learning TypeScript, modern frontend frameworks, and deployment workflows. Open to collaboration, mentorship, and interesting side-projects.
+Hey! I'm **Divyansh Mishra**, a B.Tech student at the **Indian Institute of Information Technology, Bhagalpur**, passionate about software engineering and building impactful technology.
 
-## Skills & Technologies
+I enjoy working across the software stack, from designing interactive frontend experiences to developing backend systems, distributed architectures, and AI-powered applications.
 
-js,ts,html,css,react,nextjs,nodejs,vercel,git,github
+- 🎓 B.Tech in Mechatronics & Automation Engineering — IIIT Bhagalpur.
+- 💻 Practicing Data Structures & Algorithms and Competitive Programming.
+- ⚙️ Exploring Distributed Systems, Backend Engineering & System Design.
+- 🤖 Building AI-powered applications and exploring LLMs, RAG & Multimodal AI.
+- 🚀 Currently working on scalable software engineering projects.
+- 🌱 Interested in Open Source and GSoC 2027.
+- 🏆 Grand Finale Finalist — India AI Impact Buildathon (Top 2% among 40,000+ participants).
+- 🎪 Fest Head — ProtoFos 2026, IIIT Bhagalpur.
 
-## Top Projects
+---
 
-Here are some of my notable projects — links, short descriptions and stats.
+## 🧰 Tech Stack
 
-1. [Foodii](https://github.com/Divyansh9917/Foodii) 🍔
-   - Description: Full-stack food-ordering UI (deployed: https://foodii-ten.vercel.app)
-   - Stars: 0 | Forks: 0 | Watchers: 0 | Issues: 0
-   - Primary language: JavaScript
+### Programming Languages
 
-2. [Soundscape](https://github.com/Divyansh9917/Soundscape) 🎧
-   - Description: Music player website inspired by Spotify (deployed: https://spotify-clone-eta-three-34.vercel.app)
-   - Stars: 0 | Forks: 0 | Watchers: 0 | Issues: 0
-   - Primary language: JavaScript
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,java&theme=dark"/>
+</p>
 
-3. [Imagekit](https://github.com/Divyansh9917/Imagekit) 🖼️
-   - Description: Image-related toolkit / utilities (TypeScript project)
-   - Stars: 0 | Forks: 0 | Watchers: 0 | Issues: 0
-   - Primary language: TypeScript
+### Frontend Development
 
-4. [FRAUD_HACKATHON](https://github.com/Divyansh9917/FRAUD_HACKATHON) 🚩
-   - Description: Hackathon project ("THIS HACKATHON IS FRAUD") — demo deployed: https://fraud-hackathon.vercel.app
-   - Stars: 0 | Forks: 0 | Watchers: 0 | Issues: 0
-   - Primary language: JavaScript
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark"/>
+</p>
 
-5. [NETFLIX](https://github.com/Divyansh9917/NETFLIX) 🎬
-   - Description: Netflix-style landing/start page clone
-   - Stars: 0 | Forks: 0 | Watchers: 0 | Issues: 0
-   - Primary language: CSS
+### Backend & Databases
 
-(You can find more projects on my GitHub: https://github.com/Divyansh9917)
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,postgres,mysql,fastapi,spring&theme=dark"/>
+</p>
 
-## GitHub Stats
+### AI / Machine Learning
 
-#### Key Stats
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv&theme=dark"/>
+</p>
 
-- Public repositories: **7**
-- Followers: **0**
-- Following: **0**
+### DevOps & Developer Tools
 
-Badges & stats:
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode,vercel&theme=dark"/>
+</p>
 
-- ![GitHub followers](https://img.shields.io/github/followers/Divyansh9917?label=Followers&style=social)
-- ![Repositories](https://img.shields.io/badge/Public%20Repos-7-blue)
+---
 
-Profile stats card:
+## 🚀 Featured Projects
 
-![GitHub Stats Card](https://github-readme-stats.vercel.app/api?username=Divyansh9917&show_icons=true&theme=default)
+### 1. ResQMesh — Distributed Job Scheduling & Self-Healing Platform
 
-(Use the cards above in your README to display live GitHub statistics.)
+[![Repository](https://img.shields.io/badge/Repository-ResQMesh-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/ResQMesh-Project)
 
-## Recent Activity
+A distributed infrastructure platform designed for reliable job scheduling, execution, failure recovery and real-time observability.
 
-Here are my most recent GitHub activities (latest events):
+**Engineering Highlights:**
+- Transactional Outbox Pattern with MongoDB ACID transactions.
+- Redis Streams and Consumer Groups for asynchronous processing.
+- Distributed workers with heartbeat, leases and fencing checks.
+- Automatic crash recovery and Dead Letter Queue (DLQ).
+- Idempotent execution and transactional job replay.
+- Real-time monitoring using Socket.IO.
+- AI-powered Incident Copilot.
 
-- ✅ 2026-03-29T12:35:43Z — CreateEvent: created branch `main` in [Divyansh9917/Divyansh9917](https://github.com/Divyansh9917/Divyansh9917)
-- 🔄 2026-03-29T12:26:55Z — PushEvent: pushed to [Divyansh9917/Foodii](https://github.com/Divyansh9917/Foodii)
-- 🔄 2026-03-29T12:16:44Z — PushEvent: pushed to [Divyansh9917/Foodii](https://github.com/Divyansh9917/Foodii)
-- 🔄 2026-03-29T12:12:30Z — PushEvent: pushed to [Divyansh9917/Foodii](https://github.com/Divyansh9917/Foodii)
-- 🔄 2026-03-29T12:07:32Z — PushEvent: pushed to [Divyansh9917/Foodii](https://github.com/Divyansh9917/Foodii)
-- 🔄 2026-03-29T11:55:30Z — PushEvent: pushed to [Divyansh9917/Foodii](https://github.com/Divyansh9917/Foodii)
-- 📢 2025-10-13T18:58:46Z — PublicEvent: published repository [Divyansh9917/Foodii](https://github.com/Divyansh9917/Foodii)
+**Tech:** Node.js, Express.js, MongoDB, Redis, Next.js, Socket.IO, Docker.
 
-(These highlights reflect active development, especially on the Foodii project.)
+### 2. SatQuery AI — Agentic Multimodal Remote Sensing Assistant
 
-## Latest Blog Posts
+[![Repository](https://img.shields.io/badge/Repository-SatQuery_AI-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/sat-query)
 
-I don't have a public blog linked on my GitHub profile right now. 📝
+An agentic multimodal AI system that analyzes satellite imagery through natural language queries.
 
-If you maintain articles or a personal site, add the link to your GitHub profile (or share it here) and I'll list recent posts. Meanwhile, check project READMEs for walkthroughs and technical notes.
+**Key Capabilities:**
+- Visual Question Answering and Image Captioning.
+- Text-based Region Grounding.
+- Bi-temporal Change Detection.
+- Optical and SAR Image Fusion.
+- Agentic Orchestration and Tool Routing.
 
-## Connect with Me
+**Tech:** Python, FastAPI, PyTorch, BLIP-2, GroundingDINO, Next.js, OpenCV.
 
-{}
+### 3. Private Search Engine
 
-## Certifications
+[![Repository](https://img.shields.io/badge/Repository-Private_Search_Engine-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/private-search-engine)
 
-- [Certification Name](link-to-certificate) - Issuing organization, Year
+A privacy-preserving web search engine developed as a B.Tech project.
 
-## My Talks
+**Core Modules:**
+- Web Crawling and Content Extraction.
+- Document Indexing.
+- Search and Ranking.
+- Privacy Layer.
+- Administrative Dashboard.
 
-- [Talk Title](link-to-talk) - Brief description of the talk
+**Tech:** React, Python FastAPI, Scrapy, PostgreSQL, OpenSearch, Docker.
+
+### 4. TRADE — Proprietary Trading Terminal
+
+[![Repository](https://img.shields.io/badge/Repository-TRADE-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/TRADE)
+
+A full-stack mock trading platform inspired by professional trading terminals.
+
+- Order execution and portfolio management.
+- Fixed-grid trading interface.
+- Authentication using Clerk.
+- Financial charts using TradingView Lightweight Charts.
+
+**Tech:** Next.js, JavaScript, Node.js, Express.js, MongoDB, Clerk.
+
+### 5. Foodii — Full-Stack Food Ordering Application
+
+[![Repository](https://img.shields.io/badge/Repository-Foodii-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/Foodii)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-22c55e?style=flat-square&logo=vercel)](https://foodii-spch.vercel.app/)
+
+A full-stack food application featuring a modern frontend, backend APIs, database integration and authentication.
+
+**Tech:** React, Node.js, Express.js, MongoDB, Clerk, Tailwind CSS.
+
+### 6. PlaceMe — Campus to Corporate
+
+[![Repository](https://img.shields.io/badge/Repository-PlaceMe-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/PlaceMe)
+
+A campus placement portal used as a running example in interview preparation training, featuring student, recruiter and administrator workflows.
+
+**Tech:** Java, Spring Boot, Spring Security, JWT, React, MySQL, Docker.
+
+### 7. Soundscape — Music Player
+
+[![Repository](https://img.shields.io/badge/Repository-Soundscape-181717?style=flat-square&logo=github)](https://github.com/Divyansh9917/Soundscape)
+
+A responsive music player featuring playlists, playback controls, repeat functionality and interactive UI.
+
+**Tech:** JavaScript, HTML, CSS.
+
+---
+
+## 🏆 Achievements & Leadership
+
+- 🥇 Grand Finale Finalist — India AI Impact Buildathon.
+- 🚀 Top 2% among 40,000+ participating teams/participants.
+- 🎓 IIIT Bhagalpur — B.Tech.
+- 🎪 Fest Head — ProtoFos 2026.
+- 💡 Building engineering-focused projects across AI, backend systems and full-stack development.
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Divyansh9917&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyansh9917&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Divyansh9917&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Divyansh9917&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Divyansh9917)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Divyansh9917/Divyansh-Mishra-Portfolio)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Great software is built by solving hard problems, one commit at a time."
+
+**Thanks for visiting my profile! Let's build something meaningful. 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=100&section=footer" width="100%"/>
+
+</div>
