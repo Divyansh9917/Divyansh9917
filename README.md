@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Divyansh9917-181717?style=for-the-badge&logo=github)](https://github.com/Divyansh9917)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Divyansh9917/Divyansh-Mishra-Portfolio)
-[![Profile Views](https://komarev.com/ghpvc/?username=Divyansh9917&style=for-the-badge&color=6366f1)](https://github.com/Divyansh9917)
+
 
 *Turning complex problems into scalable software solutions.*
 
@@ -36,7 +36,7 @@ I enjoy working across the software stack, from designing interactive frontend e
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,java&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python&theme=dark"/>
 </p>
 
 ### Frontend Development
@@ -48,7 +48,7 @@ I enjoy working across the software stack, from designing interactive frontend e
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,postgres,mysql,fastapi,spring&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,postgres,mysql,fastapi,restapi&theme=dark"/>
 </p>
 
 ### AI / Machine Learning
